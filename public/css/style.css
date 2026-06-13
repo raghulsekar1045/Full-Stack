@@ -1,0 +1,123 @@
+body { font-family: 'Poppins', sans-serif; background: #f8f9fa; }
+.navbar { background: linear-gradient(90deg, #1e3c72, #2a5298); }
+.hero-bg { height: 85vh; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=1200'); background-size: cover; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+
+/* THEME: CLASSIC RESUME (Matching Uploaded PDF) */
+.theme-docs {
+    width: 210mm;
+    min-height: 297mm;
+    padding: 20mm;
+    margin: auto;
+    background: white;
+    font-family: 'Times New Roman', Times, serif;
+    color: #000;
+    line-height: 1.4;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#resume-header-area {
+    text-align: left;
+    border-bottom: 2px solid #000;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+}
+
+#outName {
+    font-size: 26pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.contact-bar {
+    font-size: 10pt;
+    color: #333;
+    margin-top: 5px;
+}
+
+.section-title {
+    font-size: 13pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-bottom: 1px solid #000;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    padding-bottom: 2px;
+}
+
+.resume-link { color: #000; text-decoration: underline; }
+
+/* Bullet Point Lists */
+.v-list-item { margin-bottom: 10px; }
+.v-list-item h6 {
+    font-size: 11pt;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between; /* Pushes dates to the right */
+    margin-bottom: 2px;
+}
+.v-list-item ul {
+    padding-left: 20px;
+    list-style-type: disc;
+    font-size: 10.5pt;
+    margin: 0;
+}
+
+/* THEME: VIBRANT */
+.theme-vibrant .resume-header { background: #6610f2; color: white; }
+.theme-vibrant .section-title { color: #6610f2; border-left: 5px solid #6610f2; padding-left: 10px; background: #f3eaff; }
+
+/* DRAG AND DROP */
+.drag-sec { cursor: grab; padding: 5px; border: 1px dashed transparent; }
+.drag-sec.dragging { opacity: 0.4; border-color: #0d6efd; background: #e7f1ff; }
+.v-list { display: flex; flex-direction: column; gap: 8px; }
+
+.scroll-box { max-height: 85vh; overflow-y: auto; }
+
+/* --- CLASSICAL TEMPLATE SPECIFIC --- */
+.theme-classical {
+    font-family: 'Times New Roman', Times, serif !important;
+    padding: 40px;
+    color: #000;
+    line-height: 1.4;
+    background: white;
+}
+
+.theme-classical .name {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.theme-classical .contact {
+    font-size: 11px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.theme-classical .section-title {
+    font-size: 14px;
+    font-weight: bold;
+    border-bottom: 1px solid #000;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.theme-classical .title-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.theme-classical .desc, 
+.theme-classical li {
+    font-size: 11px;
+    margin-bottom: 2px;
+}
+
+.theme-classical ul {
+    padding-left: 18px;
+}
